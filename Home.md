@@ -14,3 +14,9 @@
 • De restaurer le serveur MySQL avec une sauvegarde spécifique
 • De supprimer des sauvegardes au-delà d’une certaine durée (exemple : 7 jours)
 • BONUS : restaurer seulement une base de données spécifique
+
+# 1) Installer et configurer un serveur MySQl
+Pour commencer nous allons installer LAMP (Linux, Apache, MySQL, PHP), cela va nous servir pour tout le projet.
+
+## Installation de LAMP
+`sudo apt install apache2 php mysql-server libapache2-mod-php php-mysql`
